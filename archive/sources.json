@@ -1,0 +1,34 @@
+[
+  {
+    "file": "factbook.json-144d6977.tar.gz",
+    "url": "https://codeload.github.com/factbook/factbook.json/tar.gz/144d6977b2b01ac1cbd220de754c0a005616760b",
+    "retrieved": "2026-12-12",
+    "bytes": 2697956,
+    "sha256": "3e70c3008d32b670e6eb7be3f93f03b4a6ce368258a21d3d09f5d47409b41ece",
+    "note": "factbook.json repository at commit 144d6977 (last data update 2026-01-22, 'auto-update week 4'); CC0 1.0"
+  },
+  {
+    "file": "country-codes.csv",
+    "url": "https://datahub.io/core/country-codes/_r/-/data/country-codes.csv",
+    "retrieved": "2026-12-12",
+    "bytes": 134009,
+    "sha256": "d1b2dfc28f56edcd44a7de61fcd4e5453a784e127155fe07f4641c0d036ae4bf",
+    "note": "DataHub core/country-codes, used for FIPS to ISO 3166-1 alpha-3"
+  },
+  {
+    "file": "cia-factbook-copyright-2025-12-29.html",
+    "url": "http://web.archive.org/web/20251229164417id_/https://www.cia.gov/the-world-factbook/about/copyright-and-contributors/",
+    "retrieved": "2026-12-12",
+    "bytes": 363430,
+    "sha256": "269635869b36ba3d15cd4d37e3bdccb90529886327ac1370f256b56f6d0c5d83",
+    "note": "Internet Archive capture of the Factbook copyright page; script blocks emptied"
+  },
+  {
+    "file": "cia-factbook-farewell-2026-02-04.html",
+    "url": "https://www.cia.gov/stories/story/spotlighting-the-world-factbook-as-we-bid-a-fond-farewell/",
+    "retrieved": "2026-12-12",
+    "bytes": 532722,
+    "sha256": "ef9dedb4fddd8d628fddeac9f7b9b6120469edcc1282e8907106601c17f0000b",
+    "note": "CIA farewell notice; script blocks emptied"
+  }
+]

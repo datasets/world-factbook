@@ -1,0 +1,519 @@
+{
+  "name": "world-factbook",
+  "title": "CIA World Factbook, Last Snapshot (January 2026)",
+  "status": "structured",
+  "description": "The last available snapshot of the CIA World Factbook, which the CIA ended on 4 February 2026: key figures for 261 countries, territories, oceans and the world (data of 22 January 2026), plus every Factbook field as text. In 107 of 196 countries women now have fewer than 2.1 children on average; the median person is 15 in Niger and 50 in Japan.",
+  "version": "2026.01.22",
+  "keywords": [
+    "CIA World Factbook",
+    "World Factbook data",
+    "World Factbook last edition",
+    "World Factbook download CSV",
+    "country profiles data",
+    "country facts CSV",
+    "fertility rate by country",
+    "median age by country",
+    "life expectancy by country",
+    "population by country",
+    "GDP per capita by country",
+    "FIPS 10-4 country codes"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: a work of the US federal government. The Factbook stated: \"Factbook data, including photos and maps, is the public domain and may be copied freely without permission from the Central Intelligence Agency (CIA).\" The CIA seal may not be copied without permission. The factbook.json compilation is dedicated to the public domain (CC0 1.0).",
+      "path": "https://www.usa.gov/government-copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Central Intelligence Agency, The World Factbook (ended 4 February 2026), as captured by the factbook.json project, last data update 22 January 2026 (commit 144d6977)",
+      "path": "https://github.com/factbook/factbook.json/tree/144d6977b2b01ac1cbd220de754c0a005616760b"
+    },
+    {
+      "title": "CIA, Spotlighting The World Factbook as We Bid a Fond Farewell (4 February 2026)",
+      "path": "https://www.cia.gov/stories/story/spotlighting-the-world-factbook-as-we-bid-a-fond-farewell/"
+    },
+    {
+      "title": "CIA, The World Factbook: Copyright and Contributors (Internet Archive copy, 29 December 2025)",
+      "path": "http://web.archive.org/web/20251229164417/https://www.cia.gov/the-world-factbook/about/copyright-and-contributors/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "countries",
+      "path": "data/countries.csv",
+      "title": "Key figures by country and area, Factbook data of 22 January 2026",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "gec"
+        ],
+        "fields": [
+          {
+            "name": "gec",
+            "type": "string",
+            "description": "Factbook entity code (FIPS 10-4 / GEC style, as used in the Factbook's own file names), e.g. UK, CH (China), XX (World)."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code, matched through DataHub's country-codes dataset; blank for Kosovo (no ISO code), oceans, the World, the EU and areas without one. The Gaza Strip and West Bank both carry PSE, Svalbard and Jan Mayen both SJM."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Short name as the Factbook gives it (conventional short form)."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "country (197: an ISO 3166-1 code and no dependency status in the Factbook, plus Kosovo), dependency or special area (57, including Antarctica, the Gaza Strip and the West Bank), union (European Union), ocean, or world. Not a statement on sovereignty.",
+            "constraints": {
+              "enum": [
+                "country",
+                "dependency or special area",
+                "union",
+                "ocean",
+                "world"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Factbook region (its folder name), e.g. europe, africa, south-asia."
+          },
+          {
+            "name": "capital",
+            "type": "string",
+            "description": "Capital as the Factbook names it."
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Total area, square kilometres. Factbook field Geography > Area > total; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "population",
+            "type": "number",
+            "description": "Population. Factbook field People and Society > Population > total; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for population (usually an estimate for that year)."
+          },
+          {
+            "name": "median_age",
+            "type": "number",
+            "description": "Median age, years. Factbook field People and Society > Median age > total; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "median_age_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for median_age (usually an estimate for that year)."
+          },
+          {
+            "name": "population_growth_pct",
+            "type": "number",
+            "description": "Population growth rate, % a year. Factbook field People and Society > Population growth rate; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "population_growth_pct_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for population_growth_pct (usually an estimate for that year)."
+          },
+          {
+            "name": "birth_rate",
+            "type": "number",
+            "description": "Births per 1,000 people a year. Factbook field People and Society > Birth rate; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "birth_rate_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for birth_rate (usually an estimate for that year)."
+          },
+          {
+            "name": "death_rate",
+            "type": "number",
+            "description": "Deaths per 1,000 people a year. Factbook field People and Society > Death rate; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "death_rate_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for death_rate (usually an estimate for that year)."
+          },
+          {
+            "name": "net_migration_rate",
+            "type": "number",
+            "description": "Net migrants per 1,000 people a year. Factbook field People and Society > Net migration rate; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "net_migration_rate_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for net_migration_rate (usually an estimate for that year)."
+          },
+          {
+            "name": "urban_pct",
+            "type": "number",
+            "description": "Urban population, % of total. Factbook field People and Society > Urbanization > urban population; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "urban_pct_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for urban_pct (usually an estimate for that year)."
+          },
+          {
+            "name": "life_expectancy",
+            "type": "number",
+            "description": "Life expectancy at birth, years. Factbook field People and Society > Life expectancy at birth > total population; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "life_expectancy_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for life_expectancy (usually an estimate for that year)."
+          },
+          {
+            "name": "infant_mortality",
+            "type": "number",
+            "description": "Infant deaths per 1,000 live births. Factbook field People and Society > Infant mortality rate > total; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "infant_mortality_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for infant_mortality (usually an estimate for that year)."
+          },
+          {
+            "name": "fertility_rate",
+            "type": "number",
+            "description": "Total fertility rate, children per woman. Factbook field People and Society > Total fertility rate; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "fertility_rate_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for fertility_rate (usually an estimate for that year)."
+          },
+          {
+            "name": "obesity_pct",
+            "type": "number",
+            "description": "Adults with obesity, %. Factbook field People and Society > Obesity - adult prevalence rate; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "obesity_pct_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for obesity_pct (usually an estimate for that year)."
+          },
+          {
+            "name": "gdp_ppp_usd",
+            "type": "number",
+            "description": "Real GDP at purchasing power parity, US dollars (the Factbook states the price base in a note, mostly 2021 dollars). Factbook field Economy > Real GDP (purchasing power parity); latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "gdp_ppp_usd_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for gdp_ppp_usd (usually an estimate for that year)."
+          },
+          {
+            "name": "gdp_per_capita_ppp_usd",
+            "type": "number",
+            "description": "Real GDP per person at purchasing power parity, US dollars (mostly 2021 dollars). Factbook field Economy > Real GDP per capita; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "gdp_per_capita_ppp_usd_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for gdp_per_capita_ppp_usd (usually an estimate for that year)."
+          },
+          {
+            "name": "gdp_official_usd",
+            "type": "number",
+            "description": "GDP at the official exchange rate, current US dollars. Factbook field Economy > GDP (official exchange rate); latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "gdp_official_usd_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for gdp_official_usd (usually an estimate for that year)."
+          },
+          {
+            "name": "gdp_growth_pct",
+            "type": "number",
+            "description": "Real GDP growth, %. Factbook field Economy > Real GDP growth rate; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "gdp_growth_pct_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for gdp_growth_pct (usually an estimate for that year)."
+          },
+          {
+            "name": "inflation_pct",
+            "type": "number",
+            "description": "Consumer price inflation, %. Factbook field Economy > Inflation rate (consumer prices); latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "inflation_pct_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for inflation_pct (usually an estimate for that year)."
+          },
+          {
+            "name": "unemployment_pct",
+            "type": "number",
+            "description": "Unemployment rate, % of labour force. Factbook field Economy > Unemployment rate; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "unemployment_pct_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for unemployment_pct (usually an estimate for that year)."
+          },
+          {
+            "name": "public_debt_pct_gdp",
+            "type": "number",
+            "description": "Public debt, % of GDP (the Factbook's definition varies by country: central or general government). Factbook field Economy > Public debt; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "public_debt_pct_gdp_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for public_debt_pct_gdp (usually an estimate for that year)."
+          },
+          {
+            "name": "exports_usd",
+            "type": "number",
+            "description": "Exports of goods and services, US dollars. Factbook field Economy > Exports; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "exports_usd_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for exports_usd (usually an estimate for that year)."
+          },
+          {
+            "name": "imports_usd",
+            "type": "number",
+            "description": "Imports of goods and services, US dollars. Factbook field Economy > Imports; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "imports_usd_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for imports_usd (usually an estimate for that year)."
+          },
+          {
+            "name": "military_spending_pct_gdp",
+            "type": "number",
+            "description": "Military spending, % of GDP. Factbook field Military and Security > Military expenditures; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "military_spending_pct_gdp_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for military_spending_pct_gdp (usually an estimate for that year)."
+          },
+          {
+            "name": "electricity_access_pct",
+            "type": "number",
+            "description": "Population with access to electricity, %. Factbook field Energy > Electricity access > electrification - total population; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "electricity_access_pct_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for electricity_access_pct (usually an estimate for that year)."
+          },
+          {
+            "name": "co2_emissions_tonnes",
+            "type": "number",
+            "description": "Carbon dioxide emissions, tonnes a year. Factbook field Environment > Carbon dioxide emissions > total emissions; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "co2_emissions_tonnes_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for co2_emissions_tonnes (usually an estimate for that year)."
+          },
+          {
+            "name": "internet_users_pct",
+            "type": "number",
+            "description": "Internet users, % of population. Factbook field Communications > Internet users > percent of population; latest year given. Blank where the Factbook gives no figure or only prose."
+          },
+          {
+            "name": "internet_users_pct_year",
+            "type": "integer",
+            "description": "Year the Factbook gives for internet_users_pct (usually an estimate for that year)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "fields",
+      "path": "data/fields.csv",
+      "title": "Every Factbook field for every entity, as text",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "gec",
+          "category",
+          "field",
+          "subfield"
+        ],
+        "fields": [
+          {
+            "name": "gec",
+            "type": "string",
+            "description": "Factbook entity code."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Entity name."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Factbook section, e.g. Geography, People and Society, Economy, Government."
+          },
+          {
+            "name": "field",
+            "type": "string",
+            "description": "Factbook field, e.g. Population, Exports - partners."
+          },
+          {
+            "name": "subfield",
+            "type": "string",
+            "description": "Part of the field, e.g. total, male, female, note, or a year label such as 'Exports 2024'; 'value' for the field's main text."
+          },
+          {
+            "name": "text",
+            "type": "string",
+            "description": "The Factbook text, with HTML tags removed."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "fertility-and-age",
+      "title": "In 107 of 196 countries women have fewer than 2.1 children on average, and those populations are older",
+      "description": "Each dot is a country: total fertility rate (children per woman) against median age, mostly 2025 Factbook estimates (Western Sahara: 2020). 2.1 is roughly the rate at which a population replaces itself without migration.",
+      "resources": [
+        "countries"
+      ],
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 52,
+        "x": {
+          "label": "Children per woman (total fertility rate)",
+          "grid": true,
+          "domain": [
+            0,
+            7
+          ]
+        },
+        "y": {
+          "label": "Median age (years)",
+          "grid": true,
+          "domain": [
+            10,
+            60
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "v": 2.1
+              }
+            ],
+            "x": "v",
+            "stroke": "#9ca3af",
+            "strokeDasharray": "4,3",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 2.1,
+                "y": 59,
+                "t": "2.1"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "dx": 4,
+            "textAnchor": "start"
+          },
+          {
+            "type": "dot",
+            "data": {
+              "resource": "countries"
+            },
+            "filter": [
+              {
+                "field": "type",
+                "eq": "country"
+              }
+            ],
+            "x": "fertility_rate",
+            "y": "median_age",
+            "fill": "#1d4ed8",
+            "fillOpacity": 0.6,
+            "r": 3,
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 6.55,
+                "y": 15.3,
+                "t": "Niger"
+              },
+              {
+                "x": 0.68,
+                "y": 47.0,
+                "t": "South Korea"
+              },
+              {
+                "x": 1.41,
+                "y": 50.2,
+                "t": "Japan"
+              },
+              {
+                "x": 1.55,
+                "y": 57.5,
+                "t": "Monaco"
+              },
+              {
+                "x": 4.59,
+                "y": 19.4,
+                "t": "Nigeria"
+              },
+              {
+                "x": 2.0,
+                "y": 30.1,
+                "t": "India"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "dx": 6,
+            "textAnchor": "start",
+            "stroke": "#374151"
+          }
+        ]
+      }
+    }
+  ]
+}
