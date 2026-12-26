@@ -2,7 +2,7 @@
   "name": "world-factbook",
   "title": "CIA World Factbook, Last Snapshot (January 2026)",
   "status": "structured",
-  "description": "The last available snapshot of the CIA World Factbook, which the CIA ended on 4 February 2026: key figures for 261 countries, territories, oceans and the world (data of 22 January 2026), plus every Factbook field as text. In 107 of 196 countries women now have fewer than 2.1 children on average; the median person is 15 in Niger and 50 in Japan.",
+  "description": "In 107 of 196 countries women now have fewer than 2.1 children on average; the median person is 15 in Niger and 50 in Japan. The last available snapshot of the CIA World Factbook, which the CIA ended on 4 February 2026: key figures for 261 countries, territories, oceans and the world (data of 22 January 2026), plus every Factbook field as text.",
   "version": "2026.01.22",
   "keywords": [
     "CIA World Factbook",
