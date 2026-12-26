@@ -6,7 +6,7 @@ The CIA ended the World Factbook on 4 February 2026, after more than 60 years. T
 - **A 42-year gap in median age.** The median age is 15 in Niger, 16 in Somalia and Uganda, against 47 in South Korea, 50 in Japan and 58 in Monaco. 24 countries have a median age under 20; 17 are over 45.
 - **India is the most populous country.** 1.419 billion people against China's 1.407 billion (2025 estimates), out of 8.06 billion in the world (2024).
 - **Life expectancy ranges from 54 to 90 years.** Afghanistan (54), the Central African Republic (56) and Somalia (57) are lowest; Monaco (90), Singapore (87) and Japan (85) highest.
-- **Income per person varies more than 1,000-fold.** Real GDP per person (purchasing power parity) is about $200 in Yemen and $400 in South Sudan, against $132,600 in Singapore and $270,100 in Monaco.
+- **Income per person varies more than 150-fold.** Real GDP per person (purchasing power parity, in 2021 dollars) is about $800 in Burundi and $1,100 in the Central African Republic, against $128,200 in Luxembourg and $132,600 in Singapore. This compares the 185 countries the Factbook gives in 2021 dollars; Yemen ($200) and Monaco ($270,100) are among the ten it gives in another year's dollars.
 
 ## Data
 
@@ -20,6 +20,7 @@ The CIA ended the World Factbook on 4 February 2026, after more than 60 years. T
 - **Years differ by field and by country.** Most demographic figures are 2025 estimates (population is 2024 or 2025 for countries, older for some territories), GDP mostly 2024, obesity 2016, and small territories often older (the Falklands' life expectancy is for 2017). Apart from area, each figure in `countries.csv` has a year column, blank where the source gives no year.
 - **Most figures are estimates, not national statistics.** The Factbook compiled them from US agencies (among them the Census Bureau), international bodies and other sources, and the 2025 demographic figures are projections. They can differ from UN or national figures.
 - **The key figures are parsed from text.** Where the Factbook gives only prose (North Korea's military spending: "an estimated 20-30% of GDP"), the number is left blank; the text is in `fields.csv`. Values are as published, including the Factbook's rounding (GDP per person usually to the nearest $100).
+- **GDP per person is not on one basis for every country.** The Factbook gives 185 countries in 2021 dollars, but Cuba, Eritrea, Liechtenstein, Monaco, North Korea, South Sudan, Venezuela and Yemen in 2015 dollars, Turkmenistan in 2017 dollars and Taiwan in current dollars. Some of these don't fit the Factbook's own totals: Yemen's GDP divided by its population is about $540, not $200, and Taiwan's about $74,000, not $32,300. Leave them out when ranking countries. The note for each is in `fields.csv`.
 - **This is not the CIA's own file.** The CIA's site and its downloadable archives now redirect to a farewell page. The data come from factbook.json, an open project that copied the Factbook's site data every week; its last update was 22 January 2026, two weeks before the shutdown, so any changes the CIA made after that are missing.
 
 ## Source and licence

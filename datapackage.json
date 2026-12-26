@@ -224,7 +224,7 @@
           {
             "name": "gdp_per_capita_ppp_usd",
             "type": "number",
-            "description": "Real GDP per person at purchasing power parity, US dollars (mostly 2021 dollars). Factbook field Economy > Real GDP per capita; latest year given. Blank where the Factbook gives no figure or only prose."
+            "description": "Real GDP per person at purchasing power parity, US dollars (2021 dollars for 185 countries; ten others, among them Yemen, Monaco and Taiwan, are in another year's dollars and not comparable, see README). Factbook field Economy > Real GDP per capita; latest year given. Blank where the Factbook gives no figure or only prose."
           },
           {
             "name": "gdp_per_capita_ppp_usd_year",
